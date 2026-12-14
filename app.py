@@ -21,6 +21,8 @@ def dang_ky(ma_lop, ma_sv):
         return False
     if ma_sv in l["ds_sv"]:
         return False
+    l["ds_sv"].append(ma_sv)
+    return True
 
 
 def xem_lop():
