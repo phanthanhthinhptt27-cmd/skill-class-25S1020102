@@ -44,6 +44,9 @@ def chuyen_lop(ma_sv, lop_cu, lop_moi):
         return False
     if ma_sv in l_moi["ds_sv"]:
         return False
+    l_cu["ds_sv"].remove(ma_sv)
+    l_moi["ds_sv"].append(ma_sv)
+    return True
 
 
 if __name__ == "__main__":
