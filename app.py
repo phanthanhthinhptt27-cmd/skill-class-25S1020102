@@ -32,8 +32,18 @@ def xem_lop():
         tong_hoc_phi += so_dk * HOC_PHI
         print(f"{l['ma']} - {l['ten']}: {so_dk}/{l['si_so']} SV")
     return tong_hoc_phi
+
 def chuyen_lop(ma_sv, lop_cu, lop_moi):
-    pass
+    l_cu = tim_lop(lop_cu)
+    l_moi = tim_lop(lop_moi)
+    if l_cu is None or l_moi is None:
+        return False
+    if ma_sv not in l_cu["ds_sv"]:
+        return False
+    if len(l_moi["ds_sv"]) >= l_moi["si_so"]:
+        return False
+    if ma_sv in l_moi["ds_sv"]:
+        return False
 
 
 if __name__ == "__main__":
